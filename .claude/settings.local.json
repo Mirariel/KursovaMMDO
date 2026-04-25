@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python main.py)",
+      "Bash(pip install:*)",
+      "Bash(ls:*)",
+      "Bash(python verify_corners.py)",
+      "Bash(del:*)",
+      "Bash(start pythonw:*)",
+      "Bash(python -c \"import gui\")",
+      "Bash(python gui.py)",
+      "Bash(python -c ':*)"
+    ]
+  }
+}
